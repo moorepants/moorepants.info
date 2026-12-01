@@ -11,16 +11,16 @@ Devalued Academic Degrees in Post-AI World?
 :slug: devalued-msc-degree
 
 I read about 10-12 Masters of Science engineering theses each year, providing
-editorial feedback on about half of them as a primary advisor of the students,
+editorial feedback on about half of them as a primary advisor of the students
 and simply assessing the other as co-graders during a defense. I make the
 promise to my students that I will read, in full, their written works. It is,
 of course, my job to do so but I also see it as a contract of sorts with the
-student in that they promise do the hard work to write and I promise to do the
-hard work to read and review. I also quite enjoy the task because it is an
-excellent a way to see into the engineering mind of my student and a mechanism
-to have an iterative conversation about their engineering work. Their ability
-to communicate their ideas through written text is an essential engineering
-skill and it is my role to help them develop that skill.
+student in that they promise to do the hard work to write and I promise to do
+the hard work to read and review. I also quite enjoy the task because it is an
+excellent way to see into the engineering mind of my student and a mechanism to
+have an iterative conversation about their engineering work. Their ability to
+communicate their ideas through written text is an essential engineering skill
+and it is my role to help them develop that skill.
 
 Generative AI is upsetting this aspect of the advisor-student relationship,
 because we no longer know if what we are reading is what the student wrote. I
