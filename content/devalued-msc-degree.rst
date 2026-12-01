@@ -63,3 +63,13 @@ cherish it.
 So, what do we do? Remove the ability to use AI? Seems impossible. Make the MSc
 harder to achieve? What about those that don't use AI? Remove writing as an
 "essential engineering skill"? I hope not.
+
+*Edit 2026-12-01 09:04:00*: There are some rare examples of academic defense of
+human thinking. The Department of Philosophy at Trinity College in Harford,
+Connecticut simply `bans AI all together
+<https://dailynous.com/2026/11/16/philosophy-department-bans-ai-use/>`_: "So
+after having some discussion about our attitudes and understandings of AI—and
+the dangers that it’s posing to thinking and the ability of students to
+think—we were able, after some back and forth, to agree upon a single blanket
+policy, which simply forbids the use of AI in any capacity in any philosophy
+course."
