@@ -17,10 +17,10 @@ promise to my students that I will read, in full, their written works. It is,
 of course, my job to do so but I also see it as a contract of sorts with the
 student in that they promise do the hard work to write and I promise to do the
 hard work to read and review. I also quite enjoy the task because it is an
-excellent a way to see into the engineering mind of my student and mechanism to
-have an iterative conversation about their engineering work. Their ability to
-communicate their ideas through written text is an essential engineering skill
-and it is my role to help them develop that skill.
+excellent a way to see into the engineering mind of my student and a mechanism
+to have an iterative conversation about their engineering work. Their ability
+to communicate their ideas through written text is an essential engineering
+skill and it is my role to help them develop that skill.
 
 Generative AI is upsetting this aspect of the advisor-student relationship,
 because we no longer know if what we are reading is what the student wrote. I
